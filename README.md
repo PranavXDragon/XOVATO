@@ -1,17 +1,6 @@
-# Love Xovato E-Commerce
+# Xovato E-Commerce
 
 Modern, elegant and fully responsive e-commerce website built with React, TypeScript, Tailwind CSS, Framer Motion, TanStack Query (React Query), and Shadcn/ui components.
-
-Created with ❤️ by **Love Xovato Team**
-
-**[→ Open Live Demo](https://xovato-e-commerce.vercel.app/)**
-
-### 🎨 Design & Prototype
-View the full Figma design that inspired this project:
-
-**[Figma Prototype → Open in Figma](https://www.figma.com/design/zdJd4mPod30xd33lzPMAQ8/Untitled?node-id=0-1&t=opzeppelktx5RRNr-1)**
-
-(Modern e-commerce layout with hero section, product showcases, category navigation and clean product detail views)
 
 ## ✨ Features
 - 🛍️ Full-featured online shop with product listing & filtering
